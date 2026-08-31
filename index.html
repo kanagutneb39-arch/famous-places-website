@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Famous Places Around the World</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-globe"></i> World Wonders
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#places" class="nav-link">Places</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Discover the World's Most Iconic Places</h1>
+            <p class="hero-subtitle">Explore breathtaking destinations and capture unforgettable moments</p>
+            <a href="#places" class="cta-button">Explore Now</a>
+        </div>
+        <div class="hero-background">
+            <div class="floating-card card-1">
+                <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=300&h=300&fit=crop" alt="Eiffel Tower">
+            </div>
+            <div class="floating-card card-2">
+                <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=300&h=300&fit=crop" alt="Statue of Liberty">
+            </div>
+            <div class="floating-card card-3">
+                <img src="https://images.unsplash.com/photo-1548013146-72f785f38dea?w=300&h=300&fit=crop" alt="Taj Mahal">
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Places Section -->
+    <section id="places" class="places">
+        <div class="section-header">
+            <h2>Famous Places</h2>
+            <p>Explore the world's most magnificent destinations</p>
+        </div>
+
+        <div class="places-grid">
+            <!-- Place 1: Eiffel Tower -->
+            <div class="place-card">
+                <div class="place-image">
+                    <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=500&h=500&fit=crop" alt="Eiffel Tower">
+                    <div class="overlay">
+                        <button class="view-btn">View Details</button>
+                    </div>
+                </div>
+                <div class="place-info">
+                    <h3>Eiffel Tower</h3>
+                    <p class="location"><i class="fas fa-map-marker-alt"></i> Paris, France</p>
+                    <p class="description">An iconic iron lattice tower, symbol of Paris and a masterpiece of engineering.</p>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(4.8)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Place 2: Statue of Liberty -->
+            <div class="place-card">
+                <div class="place-image">
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=500&h=500&fit=crop" alt="Statue of Liberty">
+                    <div class="overlay">
+                        <button class="view-btn">View Details</button>
+                    </div>
+                </div>
+                <div class="place-info">
+                    <h3>Statue of Liberty</h3>
+                    <p class="location"><i class="fas fa-map-marker-alt"></i> New York, USA</p>
+                    <p class="description">A colossal neoclassical sculpture symbolizing freedom and democracy.</p>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(4.7)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Place 3: Taj Mahal -->
+            <div class="place-card">
+                <div class="place-image">
+                    <img src="https://images.unsplash.com/photo-1548013146-72f785f38dea?w=500&h=500&fit=crop" alt="Taj Mahal">
+                    <div class="overlay">
+                        <button class="view-btn">View Details</button>
+                    </div>
+                </div>
+                <div class="place-info">
+                    <h3>Taj Mahal</h3>
+                    <p class="location"><i class="fas fa-map-marker-alt"></i> Agra, India</p>
+                    <p class="description">A white marble mausoleum, the greatest monument to love ever built.</p>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                        <span>(4.9)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Place 4: Big Ben -->
+            <div class="place-card">
+                <div class="place-image">
+                    <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=500&h=500&fit=crop" alt="Big Ben">
+                    <div class="overlay">
+                        <button class="view-btn">View Details</button>
+                    </div>
+                </div>
+                <div class="place-info">
+                    <h3>Big Ben & Parliament</h3>
+                    <p class="location"><i class="fas fa-map-marker-alt"></i> London, UK</p>
+                    <p class="description">Gothic Revival architecture housing the iconic clock tower.</p>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(4.6)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Place 5: Colosseum -->
+            <div class="place-card">
+                <div class="place-image">
+                    <img src="https://images.unsplash.com/photo-1552832860-cfaf2c25b56d?w=500&h=500&fit=crop" alt="Colosseum">
+                    <div class="overlay">
+                        <button class="view-btn">View Details</button>
+                    </div>
+                </div>
+                <div class="place-info">
+                    <h3>Colosseum</h3>
+                    <p class="location"><i class="fas fa-map-marker-alt"></i> Rome, Italy</p>
+                    <p class="description">An ancient amphitheater, symbol of Rome's imperial might and architectural prowess.</p>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(4.7)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Place 6: Christ the Redeemer -->
+            <div class="place-card">
+                <div class="place-image">
+                    <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=500&h=500&fit=crop" alt="Christ the Redeemer">
+                    <div class="overlay">
+                        <button class="view-btn">View Details</button>
+                    </div>
+                </div>
+                <div class="place-info">
+                    <h3>Christ the Redeemer</h3>
+                    <p class="location"><i class="fas fa-map-marker-alt"></i> Rio de Janeiro, Brazil</p>
+                    <p class="description">An iconic Art Deco statue overlooking the vibrant city of Rio.</p>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(4.8)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Place 7: Great Wall of China -->
+            <div class="place-card">
+                <div class="place-image">
+                    <img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=500&h=500&fit=crop" alt="Great Wall">
+                    <div class="overlay">
+                        <button class="view-btn">View Details</button>
+                    </div>
+                </div>
+                <div class="place-info">
+                    <h3>Great Wall of China</h3>
+                    <p class="location"><i class="fas fa-map-marker-alt"></i> Northern China</p>
+                    <p class="description">A monumental defensive structure spanning thousands of kilometers.</p>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                        <span>(4.7)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Place 8: Machu Picchu -->
+            <div class="place-card">
+                <div class="place-image">
+                    <img src="https://images.unsplash.com/photo-1587595431973-160e0d94a58a?w=500&h=500&fit=crop" alt="Machu Picchu">
+                    <div class="overlay">
+                        <button class="view-btn">View Details</button>
+                    </div>
+                </div>
+                <div class="place-info">
+                    <h3>Machu Picchu</h3>
+                    <p class="location"><i class="fas fa-map-marker-alt"></i> Peru</p>
+                    <p class="description">An ancient Incan citadel set high in the Andes Mountains.</p>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(4.9)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Place 9: Pyramids of Giza -->
+            <div class="place-card">
+                <div class="place-image">
+                    <img src="https://images.unsplash.com/photo-1539865851154-e71df1d41ab0?w=500&h=500&fit=crop" alt="Pyramids of Giza">
+                    <div class="overlay">
+                        <button class="view-btn">View Details</button>
+                    </div>
+                </div>
+                <div class="place-info">
+                    <h3>Pyramids of Giza</h3>
+                    <p class="location"><i class="fas fa-map-marker-alt"></i> Egypt</p>
+                    <p class="description">Ancient monumental tombs, wonders of engineering and human achievement.</p>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(4.8)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-container">
+            <div class="about-content">
+                <h2>About This Site</h2>
+                <p>Welcome to World Wonders, your ultimate guide to the most iconic and breathtaking places on Earth. We curate the finest destinations, providing stunning photography and detailed information about landmarks that have shaped human history and culture.</p>
+                <p>Our mission is to inspire wanderlust and help travelers discover the beauty and majesty of our world.</p>
+                <div class="about-stats">
+                    <div class="stat">
+                        <h3>1000+</h3>
+                        <p>Places Listed</p>
+                    </div>
+                    <div class="stat">
+                        <h3>50+</h3>
+                        <p>Countries</p>
+                    </div>
+                    <div class="stat">
+                        <h3>100K+</h3>
+                        <p>Happy Visitors</p>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=500&h=600&fit=crop" alt="World Travel">
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="contact-container">
+            <h2>Get In Touch</h2>
+            <p>Have questions or suggestions? We'd love to hear from you!</p>
+            
+            <div class="contact-content">
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                </div>
+                
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Address</h4>
+                            <p>123 Travel Street, Adventure City, AC 12345</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@worldwonders.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>World Wonders</h4>
+                <p>Discover the magic of our planet's most iconic destinations.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#places">Places</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Categories</h4>
+                <ul>
+                    <li><a href="#">Historical</a></li>
+                    <li><a href="#">Natural</a></li>
+                    <li><a href="#">Modern</a></li>
+                    <li><a href="#">Cultural</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 World Wonders. All rights reserved. | Designed with <i class="fas fa-heart"></i> by Travel Enthusiasts</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
